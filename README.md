@@ -1,31 +1,17 @@
-# Ignacio Fagian
+<img src="assets/banner.webp" alt="Relief map of South America with Uruguay highlighted" width="100%">
 
-I build software for people who work outdoors with a phone and a bad signal.
-Field surveys, offline-first data collection, GIS, and the backends that keep
-the data honest. Based in Uruguay.
+## Hi, I'm Ignacio
 
-### Currently building
+Computer engineer from Uruguay. I like owning a feature from the database to the screen: .NET and Node on the backend, SQL Server and Postgres underneath, React on top. Maps keep showing up in my work, so I've gotten pretty good at them.
 
-**[tero-mobile](https://github.com/ignaciofagian/tero-mobile)** — a field data
-collection app on Expo + React Native. Offline-first by design: idempotent
-batch sync, dynamic schema-driven forms, MapLibre maps, and JWT auth with
-transparent refresh. Reference implementation for a larger platform.
+<a href="https://dotnet.microsoft.com"><img src="assets/tech/net.svg" height="30" alt=".NET" title=".NET"></a> <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/tech/csharp.svg" height="30" alt="C#" title="C#"></a> <a href="https://www.microsoft.com/sql-server"><img src="assets/tech/sql-server.svg" height="30" alt="SQL Server" title="SQL Server"></a> <a href="https://nodejs.org"><img src="assets/tech/node-js.svg" height="30" alt="Node.js" title="Node.js"></a> <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="assets/tech/javascript.svg" height="30" alt="JavaScript" title="JavaScript"></a> <a href="https://www.typescriptlang.org"><img src="assets/tech/typescript.svg" height="30" alt="TypeScript" title="TypeScript"></a> <a href="https://react.dev"><img src="assets/tech/react.svg" height="30" alt="React" title="React"></a> <a href="https://nextjs.org"><img src="assets/tech/next-js.svg" height="30" alt="Next.js" title="Next.js"></a> <a href="https://expo.dev"><img src="assets/tech/expo.svg" height="30" alt="Expo" title="Expo"></a> <a href="https://www.esri.com/arcgis"><img src="assets/tech/arcgis.svg" height="30" alt="ArcGIS" title="ArcGIS"></a> <a href="https://maplibre.org"><img src="assets/tech/maplibre.svg" height="30" alt="MapLibre" title="MapLibre"></a> <a href="https://leafletjs.com"><img src="assets/tech/leaflet.svg" height="30" alt="Leaflet" title="Leaflet"></a> <a href="https://qgis.org"><img src="assets/tech/qgis.svg" height="30" alt="QGIS" title="QGIS"></a> <a href="https://www.postgresql.org"><img src="assets/tech/postgresql.svg" height="30" alt="PostgreSQL" title="PostgreSQL"></a> <a href="https://www.python.org"><img src="assets/tech/python.svg" height="30" alt="Python" title="Python"></a> <a href="https://www.djangoproject.com"><img src="assets/tech/django.svg" height="30" alt="Django" title="Django"></a> <a href="https://soliditylang.org"><img src="assets/tech/solidity.svg" height="30" alt="Solidity" title="Solidity"></a> <a href="https://www.docker.com"><img src="assets/tech/docker.svg" height="30" alt="Docker" title="Docker"></a> <a href="https://azure.microsoft.com"><img src="assets/tech/azure.svg" height="30" alt="Azure" title="Azure"></a> <a href="https://git-scm.com"><img src="assets/tech/git.svg" height="30" alt="Git" title="Git"></a>
 
-### Past work
+### Projects
 
-GIS platforms and backends for Uruguayan public agencies — forestry,
-livestock, and territorial information. Backend integrations with government
-identity providers, payment gateways and registry services. Mostly private.
+<a href="https://github.com/ignaciofagian/gisbuilder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gisbuilder.svg"><img src="assets/card-gisbuilder-light.svg" alt="gisbuilder" width="400"></picture></a>&nbsp;<a href="https://github.com/ignaciofagian/wab-to-gisbuilder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wab.svg"><img src="assets/card-wab-light.svg" alt="wab-to-gisbuilder" width="400"></picture></a>
 
-### Stack
+<a href="https://github.com/ignaciofagian/tero-mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tero.svg"><img src="assets/card-tero-light.svg" alt="tero-mobile" width="400"></picture></a>&nbsp;<a href="https://github.com/ignaciofagian/analisis-de-campo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-campo.svg"><img src="assets/card-campo-light.svg" alt="analisis-de-campo" width="400"></picture></a>
 
-TypeScript, React Native, Expo, Next.js, Node.js, .NET (ASP.NET Core, EF Core),
-Python / Django, PostgreSQL + PostGIS, SQL Server, MapLibre GL, Leaflet,
-ArcGIS.
+### Get in touch
 
-Comfortable moving across mobile, web, backend and database when a feature
-needs it.
-
-### Contact
-
-nachofagian@gmail.com
+[nachofagian@gmail.com](mailto:nachofagian@gmail.com)

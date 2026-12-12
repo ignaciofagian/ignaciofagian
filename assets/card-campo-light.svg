@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150">
+<rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="5" height="149" rx="2" fill="#34a853"/>
+<text x="24" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#0969da">analisis-de-campo</text>
+<text x="378" y="37" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#59636e">Case study</text>
+<text x="24" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">Web platform for parcel analysis: CONEAT soils,</text>
+<text x="24" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328">perimeter drawing and satellite productivity.</text>
+<circle cx="30" cy="128" r="6" fill="#34a853"/>
+<text x="42" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#59636e">Google Earth Engine</text>
+</svg>
