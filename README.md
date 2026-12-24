@@ -12,9 +12,7 @@ I'm drawn to the hard projects, the ones where nobody quite knows yet how it sho
 
 - **[GisBuilder](https://github.com/ignaciofagian/gisbuilder)**: open-source, no-code builder for web maps, with a visual editor, a self-hosted Node server and Docker. [Live demo](https://gisbuilder-landing.gisbuilder-landing.workers.dev/demos/restless-earth/)
 - **[maplibre-gl-esri](https://github.com/ignaciofagian/maplibre-gl-esri)**: three plugins that bring ArcGIS symbols and services to MapLibre GL JS. [Live demo](https://ignaciofagian.github.io/maplibre-gl-esri/)
-- **[Tero mobile](https://github.com/ignaciofagian/tero-mobile)**: prototype of a field survey app designed for unreliable connectivity, with Expo and React Native.
 - **[Field analysis](https://github.com/ignaciofagian/analisis-de-campo)**: case study of a platform with React, .NET, Python and Google Earth Engine.
-- **[L.LayerTreeControl](https://github.com/ignaciofagian/L.LayerTreeControl)**: layer tree control for Leaflet, published on npm.
 
 I also send fixes to the open-source projects I use, such as [Terra Draw](https://github.com/JamesLMilner/terra-draw/pull/1018).
 
