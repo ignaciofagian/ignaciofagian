@@ -14,7 +14,7 @@ I'm drawn to the hard projects, the ones where nobody quite knows yet how it sho
 - **[maplibre-gl-esri](https://github.com/ignaciofagian/maplibre-gl-esri)**: three plugins that bring ArcGIS symbols and services to MapLibre GL JS. [Live demo](https://ignaciofagian.github.io/maplibre-gl-esri/)
 - **[Field analysis](https://github.com/ignaciofagian/analisis-de-campo)**: case study of a platform with React, .NET, Python and Google Earth Engine.
 
-I also send fixes to the open-source projects I use, such as [Terra Draw](https://github.com/JamesLMilner/terra-draw/pull/1018).
+I also send fixes to the open-source projects I use. Two are merged in Terra Draw: [undo/redo while drawing](https://github.com/JamesLMilner/terra-draw/pull/1017) and [layer order in Mapbox](https://github.com/JamesLMilner/terra-draw/pull/1018).
 
 ### Get in touch
 
