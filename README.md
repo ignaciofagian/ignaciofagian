@@ -8,10 +8,4 @@ I'm drawn to the hard projects, the ones where nobody quite knows yet how it sho
 
 <a href="https://dotnet.microsoft.com"><img src="assets/tech/net.svg" height="30" alt=".NET" title=".NET"></a> <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/tech/csharp.svg" height="30" alt="C#" title="C#"></a> <a href="https://nodejs.org"><img src="assets/tech/node-js.svg" height="30" alt="Node.js" title="Node.js"></a> <a href="https://www.typescriptlang.org"><img src="assets/tech/typescript.svg" height="30" alt="TypeScript" title="TypeScript"></a> <a href="https://react.dev"><img src="assets/tech/react.svg" height="30" alt="React" title="React"></a> <a href="https://www.postgresql.org"><img src="assets/tech/postgresql.svg" height="30" alt="PostgreSQL" title="PostgreSQL"></a> <a href="https://www.microsoft.com/sql-server"><img src="assets/tech/sql-server.svg" height="30" alt="SQL Server" title="SQL Server"></a> <a href="https://www.docker.com"><img src="assets/tech/docker.svg" height="30" alt="Docker" title="Docker"></a> <a href="https://maplibre.org"><img src="assets/tech/maplibre.svg" height="30" alt="MapLibre" title="MapLibre"></a>
 
-I also send fixes to the open-source projects I use. Two are merged in Terra Draw: [undo/redo while drawing](https://github.com/JamesLMilner/terra-draw/pull/1017) and [layer order in Mapbox](https://github.com/JamesLMilner/terra-draw/pull/1018).
-
-### Get in touch
-
-Open to remote full-stack roles. Based in Uruguay (UTC-3).
-
 [nachofagian@gmail.com](mailto:nachofagian@gmail.com)
